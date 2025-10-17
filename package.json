@@ -1,0 +1,28 @@
+{
+  "name": "llm-code-deployment",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI-powered system that can receive tasks, auto-build, auto-deploy, and auto-report back",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node tests/playwright-check.js",
+    "lint": "eslint .",
+    "prepush": "sh scripts/prepush-check.sh"
+  },
+  "keywords": ["llm", "github", "automation", "deployment"],
+  "author": "25ds3000145-SALAIJAYAVISHNU",
+  "license": "MIT",
+  "dependencies": {
+    "@octokit/rest": "^19.0.0",
+    "better-sqlite3": "^8.0.0",
+    "dotenv": "^16.0.0",
+    "express": "^4.18.0",
+    "node-fetch": "^3.3.0",
+    "playwright": "^1.35.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.40.0",
+    "eslint-config-standard": "^17.0.0"
+  }
+}
